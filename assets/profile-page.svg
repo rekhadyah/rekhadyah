@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2820" viewBox="0 0 1200 2820" role="img" aria-label="Rekha Dyah Maharani full-stack developer portfolio">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2470" viewBox="0 0 1200 2470" role="img" aria-label="Rekha Dyah Maharani full-stack developer portfolio">
 <defs>
 <radialGradient id="glow"><stop stop-color="#894dff" stop-opacity=".55"/><stop offset="1" stop-color="#894dff" stop-opacity="0"/></radialGradient>
 <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dfc8ff"/><stop offset="1" stop-color="#8654df"/></linearGradient>
 </defs>
-<rect width="1200" height="2820" fill="#09080d"/>
-<circle cx="1070" cy="210" r="480" fill="url(#glow)"/><circle cx="60" cy="1320" r="340" fill="url(#glow)" opacity=".30"/><circle cx="1100" cy="2480" r="390" fill="url(#glow)" opacity=".32"/>
+<rect width="1200" height="2470" fill="#09080d"/>
+<circle cx="1070" cy="210" r="480" fill="url(#glow)"/><circle cx="60" cy="1320" r="340" fill="url(#glow)" opacity=".30"/><circle cx="1100" cy="2200" r="390" fill="url(#glow)" opacity=".32"/>
 <g fill="none" stroke="#b995ff" stroke-opacity=".18"><circle cx="930" cy="270" r="175"/><circle cx="930" cy="270" r="135"/><ellipse cx="930" cy="270" rx="235" ry="76" transform="rotate(-25 930 270)"/><path d="M930 60v420M720 270h420"/></g>
 <circle cx="1091" cy="181" r="5" fill="#d9baff"/><circle cx="782" cy="355" r="3" fill="#d9baff"/>
 
@@ -71,19 +71,9 @@
 <text x="650" y="1952" fill="#c9c2d5" font-family="Arial, sans-serif" font-size="22" font-weight="400" >More projects and experiments</text>
 <text x="650" y="1986" fill="#c9c2d5" font-family="Arial, sans-serif" font-size="22" font-weight="400" >are waiting on GitHub.</text>
 <text x="650" y="2024" fill="#d7bfff" font-family="Arial, sans-serif" font-size="14" font-weight="700" >EXPLORE THE REPOSITORIES  ↗</text>
-<text x="70" y="2170" fill="#b894ff" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3">04  /  EXPERIENCE</text>
-<text x="70" y="2228" fill="#f7f3ff" font-family="Arial, sans-serif" font-size="43" font-weight="700" >Built through real-world work.</text>
-<path d="M70 2250H1130" stroke="#393044"/>
-<text x="70" y="2290" fill="#b894ff" font-family="Arial, sans-serif" font-size="16" font-weight="700" >2022 — 2026</text>
-<text x="290" y="2290" fill="#f7f3ff" font-family="Arial, sans-serif" font-size="24" font-weight="700" >Full Stack Programmer  /  Robotop</text>
-<text x="290" y="2327" fill="#c9c2d5" font-family="Arial, sans-serif" font-size="19" font-weight="400" >Production applications, APIs, integrations, and automation.</text>
-<path d="M70 2360H1130" stroke="#393044"/>
-<text x="70" y="2410" fill="#b894ff" font-family="Arial, sans-serif" font-size="16" font-weight="700" >2021 — 2022</text>
-<text x="290" y="2410" fill="#f7f3ff" font-family="Arial, sans-serif" font-size="23" font-weight="700" >Junior Web Programmer  /  CV. Ultima Solusi Digital</text>
-<text x="290" y="2447" fill="#c9c2d5" font-family="Arial, sans-serif" font-size="19" font-weight="400" >Laravel business applications, payments, and third-party services.</text>
-<path d="M70 2500H1130" stroke="#393044"/>
-<text x="70" y="2580" fill="#b894ff" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">HAVE AN IDEA?</text>
-<text x="70" y="2640" fill="#f7f3ff" font-family="Arial, sans-serif" font-size="43" font-weight="700" >Let’s build something useful.</text>
-<text x="70" y="2690" fill="#c9c2d5" font-family="Arial, sans-serif" font-size="20" font-weight="400" >Portfolio, email and project links are just below.</text>
-<text x="70" y="2770" fill="#aa9eb9" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">REKHA DYAH MAHARANI  /  FULL-STACK DEVELOPER</text>
+<path d="M70 2150H1130" stroke="#393044"/>
+<text x="70" y="2230" fill="#b894ff" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">HAVE AN IDEA?</text>
+<text x="70" y="2290" fill="#f7f3ff" font-family="Arial, sans-serif" font-size="43" font-weight="700" >Let’s build something useful.</text>
+<text x="70" y="2340" fill="#c9c2d5" font-family="Arial, sans-serif" font-size="20" font-weight="400" >Portfolio, email and project links are just below.</text>
+<text x="70" y="2420" fill="#aa9eb9" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">REKHA DYAH MAHARANI  /  FULL-STACK DEVELOPER</text>
 </svg>
