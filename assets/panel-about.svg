@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390">
+<rect width="1200" height="390" rx="14" fill="#eee6f7"/>
+<rect x="1" y="1" width="1198" height="388" rx="13" fill="none" stroke="#cbbbd5"/>
+<circle cx="1110" cy="72" r="75" fill="none" stroke="#7043a2" stroke-opacity=".15"/>
+<circle cx="1110" cy="72" r="48" fill="none" stroke="#7043a2" stroke-opacity=".15"/>
+<text x="52" y="48" font-family="Arial,sans-serif" font-size="15" letter-spacing="4" fill="#7043a2">01 / THE PERSON BEHIND THE CODE</text>
+<text x="50" y="105" font-family="Georgia,serif" font-size="43" fill="#271c35">A little about me</text>
+<path d="M52 127H1148" stroke="#a16ccb" stroke-opacity=".4"/>
+<text x="52" y="177" font-family="Arial,sans-serif" font-size="25" fill="#51465e">Hi, I’m Rekha — a full-stack developer with 5+ years of commercial</text>
+<text x="52" y="216" font-family="Arial,sans-serif" font-size="25" fill="#51465e">experience building web and mobile apps, business systems, and SaaS.</text>
+<text x="52" y="255" font-family="Arial,sans-serif" font-size="25" fill="#51465e"></text>
+<text x="52" y="294" font-family="Arial,sans-serif" font-size="25" fill="#51465e">I enjoy shaping a product from the first workflow and database design</text>
+<text x="52" y="333" font-family="Arial,sans-serif" font-size="25" fill="#51465e">to its interface, integrations, and production deployment.</text><text x="52" y="350" font-family="Arial,sans-serif" font-size="17" fill="#7043a2">LARAVEL   /   NEXT.JS   /   REACT NATIVE   /   AI INTEGRATIONS</text>
+</svg>

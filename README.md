@@ -1,181 +1,41 @@
 <div align="center">
-
-<img src="./assets/readme-cover.png" width="100%" alt="Rekha Dyah — Full-Stack Software Engineer" />
-
-<br/>
-
-### Hi, I'm Rekha 👋
-
-**Full-Stack Software Engineer | Software Architecture | AI Integration**
-
-Based in Indonesia 🇮🇩
-
-I build and maintain web applications, backend services, and scalable software systems, with experience across frontend development, REST APIs, database design, and third-party integrations.
-
-My work includes e-commerce platforms, SaaS applications, payment systems, AI-powered solutions, and production infrastructure.
-
-<br/>
-
-[Portfolio](https://rekhadyah.github.io/) ·
-[Email](mailto:rekhadyahmaharani@gmail.com) ·
-[Repositories](https://github.com/rekhadyah?tab=repositories)
-
+  <img src="./assets/readme-cover-purple.svg" alt="Hi, I’m Rekha — full-stack developer building web, mobile and AI experiences" width="100%" />
+  <br /><br />
+  <a href="https://rekhadyah.github.io/"><strong>PORTFOLIO</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:rekhadyahmaharani@gmail.com"><strong>EMAIL</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/rekhadyah?tab=repositories"><strong>GITHUB PROJECTS</strong></a>
 </div>
 
----
+<br />
 
-### 👩‍💻 What I Work With
+<img src="./assets/panel-about.svg" width="100%" alt="About Rekha: full-stack developer with over five years of commercial experience building web and mobile apps, business systems and SaaS, from database design to production deployment." />
 
-| Area | Technologies & Experience |
-|:--|:--|
-| **Backend Development** | PHP, Laravel, Next.js, REST API, Livewire |
-| **Frontend Development** | JavaScript, TypeScript, React, Next.js, Tailwind CSS, Alpine.js |
-| **Database & ORM** | MySQL, PostgreSQL, Prisma ORM, Relational Database Design |
-| **AI Integration** | Claude AI API, Prompt Engineering, AI-Powered Applications |
-| **Payment & Services** | Midtrans, Firebase, Payment Gateway Integration |
-| **Software Architecture** | SaaS, Multi-Tenancy, System Design, API Integration |
-| **Other Skills** | Technical SEO, UI/UX Design, Server Deployment |
+<br /><br />
 
----
+<img src="./assets/panel-toolkit.svg" width="100%" alt="Toolkit: PHP, Laravel, Livewire, REST APIs, JavaScript, TypeScript, React, Next.js, React Native, Expo, MySQL, PostgreSQL, Prisma, OpenAI, Claude, Firebase, payment gateways, Git and Linux." />
 
-### 🚀 Selected Work
+<br /><br />
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center"><strong>SELECTED WORK</strong> &nbsp; / &nbsp; A FEW THINGS I'VE BUILT</div>
 
-<h3>📦 StockFlow</h3>
+<br />
 
-<strong>Production Material & Inventory Management</strong>
+<a href="https://sekomplek.com/"><img src="./assets/panel-project-sekomplek.svg" width="100%" alt="Sekomplek — residential management platform built with Laravel and React Native. Visit project." /></a>
 
-<p>
-Centralized inventory and material management system built for shipbuilding and industrial manufacturing operations.
-</p>
+<a href="https://trexa.id/"><img src="./assets/panel-project-trexa.svg" width="100%" alt="Trexa.id and Pandu AI — trading software, automated licensing and AI-powered analytics. Visit project." /></a>
 
-<ul>
-<li>Next.js, TypeScript, Prisma & PostgreSQL</li>
-<li>Multi-warehouse & batch location tracking</li>
-<li>Auditable stock movement ledger</li>
-<li>Purchase order & supplier receiving flow</li>
-<li>AI-powered receipt processing</li>
-</ul>
+<a href="https://inventory-kapal.vercel.app/"><img src="./assets/panel-project-inventory.svg" width="100%" alt="Boat Manufacturing Inventory — production material and stock tracking built with Next.js. Visit project." /></a>
 
-<a href="https://inventory-kapal.vercel.app/">Visit Website</a>
+<a href="https://figurefactories.com/"><img src="./assets/panel-project-figure.svg" width="100%" alt="Figure Factories — custom e-commerce with automated payments and order management. Visit project." /></a>
 
-</td>
-<td width="50%" valign="top">
+<a href="https://mantalongboat.my.id/"><img src="./assets/panel-project-manta.svg" width="100%" alt="Manta Longboat — product catalog and operations system for boat manufacturing. Visit project." /></a>
 
-<h3>💻 Trexa.id</h3>
+<br />
 
-<strong>Trading Software & AI Integration</strong>
+<img src="./assets/panel-experience.svg" width="100%" alt="Experience: Full Stack Programmer at Robotop, 2022–2026; Junior Web Programmer at CV. Ultima Solusi Digital, 2021–2022." />
 
-<p>
-Full-stack platform for Expert Advisor products and custom trading automation services.
-</p>
+<br /><br />
 
-<ul>
-<li>Laravel & Filament</li>
-<li>Claude AI Assistant</li>
-<li>REST API & MetaTrader integration</li>
-<li>License management</li>
-<li>Production deployment</li>
-</ul>
+<a href="mailto:rekhadyahmaharani@gmail.com"><img src="./assets/panel-contact.svg" width="100%" alt="Let's build something useful. Email Rekha." /></a>
 
-<a href="https://trexa.id">Visit Website</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>🛒 Figure Factories</h3>
-
-<strong>Custom E-Commerce Platform</strong>
-
-<p>
-E-commerce application for ordering custom physical figurines based on Roblox characters.
-</p>
-
-<ul>
-<li>Laravel backend</li>
-<li>Payment gateway integration</li>
-<li>REST API architecture</li>
-<li>Custom order management</li>
-<li>Transaction synchronization</li>
-</ul>
-
-<a href="https://figurefactories.com">Visit Website</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>🤖 Pandu AI</h3>
-
-<strong>AI-Powered Trading Analytics</strong>
-
-<p>
-Trading analytics platform integrating MetaTrader data with Claude AI for market research and reporting.
-</p>
-
-<ul>
-<li>Laravel & Livewire</li>
-<li>Claude AI API</li>
-<li>Prompt Engineering</li>
-<li>MetaTrader REST API</li>
-<li>Payment integration</li>
-</ul>
-
-<a href="https://pandu.trexa.id">Visit Website</a>
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-<h3>⚙️ Nuvio Studio</h3>
-
-<strong>Multi-Tenant SaaS Experiment</strong>
-
-<p>
-Personal SaaS development project exploring business automation for Indonesian MSMEs.
-</p>
-
-<ul>
-<li>Multi-tenant architecture</li>
-<li>Server automation</li>
-<li>Domain provisioning</li>
-<li>WhatsApp Business integration</li>
-<li>Payment gateway integration</li>
-</ul>
-
-<sub>PERSONAL PROJECT</sub>
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-[Explore My GitHub Repositories](https://github.com/rekhadyah?tab=repositories)
-
-</div>
-
----
-
-### 📫 Get in Touch
-
-<div align="center">
-
-Open to discussing software engineering, system architecture, application development, and technical collaborations.
-
-<br/>
-
-**[Portfolio](https://rekhadyah.github.io/)** &nbsp; · &nbsp;
-**[Email](mailto:rekhadyahmaharani@gmail.com)** &nbsp; · &nbsp;
-**[GitHub](https://github.com/rekhadyah)**
-
-<br/>
-
-<sub>REKHA DYAH · FULL-STACK SOFTWARE ENGINEER</sub>
-
-</div>
+<div align="center"><sub>REKHA DYAH MAHARANI · FULL-STACK DEVELOPER</sub></div>

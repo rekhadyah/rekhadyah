@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<rect width="1200" height="340" rx="14" fill="#432663"/>
+<circle cx="1050" cy="170" r="210" fill="#7043a2" opacity=".42"/><circle cx="1050" cy="170" r="150" fill="none" stroke="#eee6f7" stroke-opacity=".3"/><circle cx="1050" cy="170" r="110" fill="none" stroke="#eee6f7" stroke-opacity=".2"/>
+<path d="M895 170h310M1050 15v310" stroke="#eee6f7" stroke-opacity=".18"/>
+<text x="70" y="95" font-family="Arial,sans-serif" font-size="16" letter-spacing="5" fill="#d7c4e8">FULL-STACK DEVELOPER / DIGITAL CRAFT</text>
+<text x="66" y="188" font-family="Georgia,serif" font-size="74" fill="#f9f7fc">Hi, I’m Rekha.</text>
+<text x="70" y="244" font-family="Arial,sans-serif" font-size="24" fill="#eee6f7">Building thoughtful web, mobile &amp; AI experiences.</text>
+<path d="M70 282h320" stroke="#a16ccb" stroke-width="3"/>
+</svg>
