@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-page.svg" width="100%" alt="Rekha Dyah Maharani — full-stack developer. I build web, mobile and AI experiences. My toolkit includes Laravel, React, Next.js, React Native, databases and AI integrations. Selected work: Sekomplek, Trexa.id and Pandu AI, Boat Manufacturing Inventory, Figure Factories and Manta Longboat." />
+  <img src="./assets/profile-pages.svg" width="100%" alt="Rekha Dyah Maharani — full-stack developer. I build web, mobile and AI experiences. My toolkit includes Laravel, React, Next.js, React Native, databases and AI integrations. Selected work: Sekomplek, Trexa.id and Pandu AI, Boat Manufacturing Inventory, Figure Factories and Manta Longboat." />
   <br /><br />
   <strong><a href="https://rekhadyah.github.io/">PORTFOLIO</a></strong> &nbsp; · &nbsp;
   <strong><a href="mailto:rekhadyahmaharani@gmail.com">EMAIL</a></strong> &nbsp; · &nbsp;
